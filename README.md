@@ -3,7 +3,7 @@
 ## Executive Summary
 Airlines operating multi-carrier portfolios frequently experience silent margin erosion when unit cost inflation (**CASK**) outpaces passenger and cargo yield (**RASK**) across competitive route blocks. To eliminate delayed manual reporting and unverified spreadsheet calculations, this repository delivers an automated commercial intelligence and governance pipeline across **16 validated carrier-year operating periods**. By enforcing pre-BI financial validation rules and isolating carriers whose **RASK–CASK Spread** falls below the **`+0.75¢` profitability threshold**, leadership gains immediate visibility into margin compression and targeted commercial interventions.
 
-![Airline Commercial & Revenue Intelligence Dashboard](./bi_assets/dashboard_preview.png)
+![Airline Commercial & Revenue Intelligence Dashboard](./dashboard_preview.png)
 
 ---
 
