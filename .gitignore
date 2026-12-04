@@ -1,0 +1,24 @@
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+# Python virtual environments & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables & local secrets
+.env
+*.pem
+*.key
+
+# Operating system & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Protect raw or restricted datasets (uncomment data/ if using non-public data)
+# data/raw/
+# *.csv
+# *.xlsx
