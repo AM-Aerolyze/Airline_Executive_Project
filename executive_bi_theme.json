@@ -1,0 +1,25 @@
+{
+  "name": "Aero-Quantum Executive Institutional Theme",
+  "dataColors": [
+    "#0B2545",
+    "#5FA8D3",
+    "#333740",
+    "#8D99AE",
+    "#F26419"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#333740",
+  "tableAccent": "#0B2545",
+  "good": "#0B2545",
+  "neutral": "#5FA8D3",
+  "bad": "#F26419",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E5E7EB" } } }],
+        "title": [{ "fontColor": { "solid": { "color": "#0B2545" } }, "fontFamily": "Segoe UI Semibold" }]
+      }
+    }
+  }
+}
